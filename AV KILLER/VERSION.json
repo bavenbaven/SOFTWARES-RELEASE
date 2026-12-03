@@ -1,15 +1,15 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaWlpT3NXUUpiemgzSzNzRlJUNWREM1VSMkVzNUxLOEhYbWJoS0h5V1hpRFRDOURaY29LVUF0b1VzbU1OTjVzUzAwN0psUG1jdW9BaHU1UEJQWlFHRWI2ZzA1ZkdLdFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzE0NDAzCWZpbGU6RVJTIFRlY2ggQVYgS0lMTEVSXzYuOS4yOF94NjQtc2V0dXAuZXhlCm9TdVR0MENJeGo4UEdoR0dHWStsSGNDVDQ1TWhDU2VDcG5Tay8yM3RLTFVVZGdYYXowMUJHYWNiR0lnS2NsTDNEMlM4Rjl5dU9xS0hYSHdtUmlTWEJBPT0K",
-                                             "url":  "https://ers-tech.net/updates/av-killer/6.9.28/ERS%20Tech%20AV%20KILLER_6.9.28_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaWlpT3NXUUpienJjdEo0NHRGc2l6NkpkT2kvZDIzT1lZbTJEczBHd01LNTBiZUhLd2kxbWNXbTBaVFpjREV4NmI3NlNCSGZSRURxU2tDWjF0VUVqYzRUZUlWWnExNmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU5MjIyCWZpbGU6RVJTIFRlY2ggQVYgS0lMTEVSXzYuOS4yOV94NjQtc2V0dXAuZXhlCno3OEFUSmQ4N0E0STFPTEUvV2FSbVMyZEllNnp3MWdOTEJNREhuajkvYlRnMjNZaEpyUGp4NzdYRUtOM3FtaFRZVE1rNnVMS3hFdnJWdGVlbTNWOEJBPT0K",
+                                             "url":  "https://ers-tech.net/updates/av-killer/6.9.29/ERS%20Tech%20AV%20KILLER_6.9.29_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-11-22T02:26:43Z",
-    "version":  "6.9.28",
-    "notes":  "ERS AV KILLER 6.9.28: 1) 侧边栏重命名：原「远程控制」优化为「屏幕镜像」，原「远程工具箱」升级为「HONOR FRP」；2) 快捷模式控制升级：ADB/Fastboot 引导与重启功能重构为下拉选择执行；3) 新增 Fastboot 核心设备信息一键读取(型号/BL锁/基带/SN/运行状态)；4) 移除手动检测，开启 Fastboot 与 ADB 全自动实时状态监听；5) 全局加入极简晴空、清泉浅波等全新高质感主题。",
+    "pub_date":  "2026-12-03T00:53:42Z",
+    "version":  "6.9.29",
+    "notes":  "ERS AV KILLER 6.9.29: 1) 登录界面新增自助购买卡密跳转入口 (https://ers-tech.net/faka)，支持客户自主购买卡密；2) 登录页新增一键跳转「卡密注册」快捷引导，自助注册账号更顺畅；3) 优化登录窗口小尺寸屏幕自适应滚动。",
     "allowed_versions":  [
-                             "6.9.27",
-                             "6.9.28"
+                             "6.9.28",
+                             "6.9.29"
                          ]
 }
